@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Read the design first
+    url: https://github.com/kizenY/float-assistant/blob/main/docs/ARCHITECTURE.md
+    about: Product, architecture, and context policy before opening an RFC.
+  - name: Security report
+    url: https://github.com/kizenY/float-assistant/security/advisories/new
+    about: Report a vulnerability privately; do not open a public issue with secrets.
